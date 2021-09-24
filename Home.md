@@ -42,6 +42,20 @@ Predict the match score
 3. Historical performance against the upcoming opponent in Home/Away
 4. Expected playing 11 and their impact against the upcoming opponent
 
+## Model B
+Predict the best 11 for upcoming match
+### Team criteria to choose best 11
+1. 4-5 defenders
+2. 1 goalkeepers
+3. 3-4 mid fielders
+4. 2-3 attackers
+5. Bench
+
+### Feature
+1. Past performance of player against the upcoming opponent
+2. current player form
+3. past performance in home/away matches
+
 
  
 
